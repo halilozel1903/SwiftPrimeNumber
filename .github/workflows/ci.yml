@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    container: swift:6.4
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run and check the output
+        shell: bash
+        run: |
+          swift Contents.swift | tee output.txt
+          grep -q "\[2, 3, 5, 7, 11, 13, .*, 89, 97\]" output.txt

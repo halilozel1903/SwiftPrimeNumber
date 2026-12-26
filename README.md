@@ -18,9 +18,7 @@ findPrimes(upTo: 20)  // [2, 3, 5, 7, 11, 13, 17, 19]
 
 The playground prints the primes up to 100:
 
-```text
-Prime numbers up to 100: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
-```
+<img src="docs/screenshots/output.png" width="760" alt="Terminal with the output of swift Contents.swift">
 
 ## Run
 
